@@ -8,7 +8,7 @@ require (
 	github.com/gophercloud/utils/v2 v2.0.0-20261130144151-10bef8345b5d
 	github.com/klauspost/compress v1.20.5
 	github.com/machinebox/progress v0.2.0
-	github.com/sapcc/go-bits v0.0.0-20261201101947-70761714338f
+	github.com/sapcc/go-bits v0.0.0-20261203170234-1369d8cfc216
 	github.com/sapcc/swift-http-import v0.0.0-20261201102349-e64134cc77d4
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/viper v1.21.0
