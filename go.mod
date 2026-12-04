@@ -14,7 +14,7 @@ require (
 	github.com/spf13/viper v1.21.0
 	github.com/xhit/go-str2duration/v2 v2.2.0
 	go.xyrillian.de/gg v1.21.0
-	go.xyrillian.de/schwift/v2 v2.2.2
+	go.xyrillian.de/schwift/v2 v2.2.3
 	golang.org/x/term v0.48.0
 )
 
