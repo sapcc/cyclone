@@ -52,8 +52,8 @@ github.com/sapcc/go-api-declarations v1.25.1 h1:Lrbf8TZY/ARg0J9IrlrObqnXjrzSzmYK
 github.com/sapcc/go-api-declarations v1.25.1/go.mod h1:bJkK8wphzlmUmN5lxBv8BbfxUXMOkW+UiC10xBHXsFs=
 github.com/sapcc/go-bits v0.0.0-20261207105343-eebd8c4cbfc2 h1:AOJQzvN1D3ZENV7IViVpStmezptReUxaoUYgxRX0E6E=
 github.com/sapcc/go-bits v0.0.0-20261207105343-eebd8c4cbfc2/go.mod h1:ZZEL8fOsa5gQwEJpHwULffYF9uY/w1q5O0w3Yb8MgFA=
-github.com/sapcc/swift-http-import v0.0.0-20261204120523-bd8159110813 h1:timyuJKIMih6BCJUMVGyyvrte/uzLre4LQX+mD2BlAE=
-github.com/sapcc/swift-http-import v0.0.0-20261204120523-bd8159110813/go.mod h1:3JJSMEr6NjAtHp8PK4TX4vOnMrNn39fTjKf1xL25pxg=
+github.com/sapcc/swift-http-import v0.0.0-20261207111856-c5c33f08c18a h1:2nPMCX3i1s/VjfnVWGjAuNDbQlaBHSbHDsPk9mhzCI8=
+github.com/sapcc/swift-http-import v0.0.0-20261207111856-c5c33f08c18a/go.mod h1:I8sY7SsA98s1WnbmvYH6ECPVEKY4mTFBUlBQ6H94HK8=
 github.com/sourcegraph/conc v0.3.1-0.20240121214520-5f936abd7ae8 h1:+jumHNA0Wrelhe64i8F6HNlS8pkoyMv5sreGx2Ry5Rw=
 github.com/sourcegraph/conc v0.3.1-0.20240121214520-5f936abd7ae8/go.mod h1:3n1Cwaq1E1/1lhQhtRK2ts/ZwZEhjcQeJQ1RuC6Q/8U=
 github.com/spf13/afero v1.15.0 h1:b/YBCLWAJdFWJTN9cLhiXXcD7mzKn9Dm86dNnfyQw1I=
