@@ -9,7 +9,7 @@ require (
 	github.com/klauspost/compress v1.20.5
 	github.com/machinebox/progress v0.2.0
 	github.com/sapcc/go-bits v0.0.0-20261207105343-eebd8c4cbfc2
-	github.com/sapcc/swift-http-import v0.0.0-20261204120523-bd8159110813
+	github.com/sapcc/swift-http-import v0.0.0-20261207111856-c5c33f08c18a
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/viper v1.21.0
 	github.com/xhit/go-str2duration/v2 v2.2.0
