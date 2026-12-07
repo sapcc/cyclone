@@ -8,8 +8,8 @@ require (
 	github.com/gophercloud/utils/v2 v2.0.0-20261130144151-10bef8345b5d
 	github.com/klauspost/compress v1.20.5
 	github.com/machinebox/progress v0.2.0
-	github.com/sapcc/go-bits v0.0.0-20261201101947-70761714338f
-	github.com/sapcc/swift-http-import v0.0.0-20261201102349-e64134cc77d4
+	github.com/sapcc/go-bits v0.0.0-20261203170234-1369d8cfc216
+	github.com/sapcc/swift-http-import v0.0.0-20261204120523-bd8159110813
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/viper v1.21.0
 	github.com/xhit/go-str2duration/v2 v2.2.0
@@ -37,7 +37,7 @@ require (
 	github.com/spf13/cast v1.10.0 // indirect
 	github.com/spf13/pflag v1.0.10 // indirect
 	github.com/subosito/gotenv v1.6.0 // indirect
-	github.com/ulikunitz/xz v0.5.17 // indirect
+	github.com/ulikunitz/xz v0.5.18 // indirect
 	go.yaml.in/yaml/v3 v3.0.4 // indirect
 	golang.org/x/crypto v0.59.0 // indirect
 	golang.org/x/net v0.63.0 // indirect

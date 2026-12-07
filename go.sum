@@ -50,10 +50,10 @@ github.com/sagikazarmark/locafero v0.11.0 h1:1iurJgmM9G3PA/I+wWYIOw/5SyBtxapeHDc
 github.com/sagikazarmark/locafero v0.11.0/go.mod h1:nVIGvgyzw595SUSUE6tvCp3YYTeHs15MvlmU87WwIik=
 github.com/sapcc/go-api-declarations v1.25.1 h1:Lrbf8TZY/ARg0J9IrlrObqnXjrzSzmYKQd/L/a71Lsg=
 github.com/sapcc/go-api-declarations v1.25.1/go.mod h1:bJkK8wphzlmUmN5lxBv8BbfxUXMOkW+UiC10xBHXsFs=
-github.com/sapcc/go-bits v0.0.0-20261201101947-70761714338f h1:8qj9v4LC864aZHTAObE8Jv6j1mKnTtmEpq7W7K3pkGU=
-github.com/sapcc/go-bits v0.0.0-20261201101947-70761714338f/go.mod h1:iYFB1a1nZVLaEXp2L158ZOyf3x7shJnEmtlaDUoFRZQ=
-github.com/sapcc/swift-http-import v0.0.0-20261201102349-e64134cc77d4 h1:wFu/EyUoLh1Y3Zti1uoL1qMCTgjusU3OfGVlOT5vMPQ=
-github.com/sapcc/swift-http-import v0.0.0-20261201102349-e64134cc77d4/go.mod h1:Pr5sl1E1wrhoQgGblvspBVIGxo2yxyoWsBFw6oeKv8U=
+github.com/sapcc/go-bits v0.0.0-20261203170234-1369d8cfc216 h1:VMx2+4S4isIW9vbfh9sjo/Cl1gX41D7SnyvbBRVISjQ=
+github.com/sapcc/go-bits v0.0.0-20261203170234-1369d8cfc216/go.mod h1:iYFB1a1nZVLaEXp2L158ZOyf3x7shJnEmtlaDUoFRZQ=
+github.com/sapcc/swift-http-import v0.0.0-20261204120523-bd8159110813 h1:timyuJKIMih6BCJUMVGyyvrte/uzLre4LQX+mD2BlAE=
+github.com/sapcc/swift-http-import v0.0.0-20261204120523-bd8159110813/go.mod h1:3JJSMEr6NjAtHp8PK4TX4vOnMrNn39fTjKf1xL25pxg=
 github.com/sourcegraph/conc v0.3.1-0.20240121214520-5f936abd7ae8 h1:+jumHNA0Wrelhe64i8F6HNlS8pkoyMv5sreGx2Ry5Rw=
 github.com/sourcegraph/conc v0.3.1-0.20240121214520-5f936abd7ae8/go.mod h1:3n1Cwaq1E1/1lhQhtRK2ts/ZwZEhjcQeJQ1RuC6Q/8U=
 github.com/spf13/afero v1.15.0 h1:b/YBCLWAJdFWJTN9cLhiXXcD7mzKn9Dm86dNnfyQw1I=
@@ -71,8 +71,8 @@ github.com/stretchr/testify v1.11.1 h1:7s2iGBzp5EwR7/aIZr8ao5+dra3wiQyKjjFuvgVKu
 github.com/stretchr/testify v1.11.1/go.mod h1:wZwfW3scLgRK+23gO65QZefKpKQRnfz6sD981Nm4B6U=
 github.com/subosito/gotenv v1.6.0 h1:9NlTDc1FTs4qu0DDq7AEtTPNw6SVm7uBMsUCUjABIf8=
 github.com/subosito/gotenv v1.6.0/go.mod h1:Dk4QP5c2W3ibzajGcXpNraDfq2IrhjMIvMSWPKKo0FU=
-github.com/ulikunitz/xz v0.5.17 h1:flR0y/x1hgM8EGV1AW3Xll6T413G0glV8UfBwR617V4=
-github.com/ulikunitz/xz v0.5.17/go.mod h1:H9Rt/W6/Qj27PGauhQc6nfCDy7vHpzsOThBSaYDoEhw=
+github.com/ulikunitz/xz v0.5.18 h1:N5hrSL8tezzRkkJpxFtrPuyyHI18rRDtjN/lbDhuKT0=
+github.com/ulikunitz/xz v0.5.18/go.mod h1:H9Rt/W6/Qj27PGauhQc6nfCDy7vHpzsOThBSaYDoEhw=
 github.com/xhit/go-str2duration/v2 v2.2.0 h1:SofrD1D+8IuhhkP+OiG1ij4Zq+FiiYSEY/sORBanDG0=
 github.com/xhit/go-str2duration/v2 v2.2.0/go.mod h1:ohY8p+0f07DiV6Em5LKB0s2YpLtXVyJfNt1+BlmyAsU=
 go.xyrillian.de/gg v1.22.0 h1:PmGC4oL1g24hJhO7r5f9iVSiC+OsphmPvOdG0KG0qqo=
