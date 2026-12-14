@@ -6,7 +6,7 @@ require (
 	github.com/google/uuid v1.6.0
 	github.com/gophercloud/gophercloud/v2 v2.16.0
 	github.com/gophercloud/utils/v2 v2.0.0-20261130144151-10bef8345b5d
-	github.com/klauspost/compress v1.20.5
+	github.com/klauspost/compress v1.21.0
 	github.com/machinebox/progress v0.2.0
 	github.com/sapcc/go-bits v0.0.0-20261210170130-49c6c2318063
 	github.com/sapcc/swift-http-import v0.0.0-20261207111856-c5c33f08c18a
