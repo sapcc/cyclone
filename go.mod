@@ -8,7 +8,7 @@ require (
 	github.com/gophercloud/utils/v2 v2.0.0-20261130144151-10bef8345b5d
 	github.com/klauspost/compress v1.20.5
 	github.com/machinebox/progress v0.2.0
-	github.com/sapcc/go-bits v0.0.0-20261210170130-49c6c2318063
+	github.com/sapcc/go-bits v0.0.0-20261217094930-27aad442566d
 	github.com/sapcc/swift-http-import v0.0.0-20261207111856-c5c33f08c18a
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/viper v1.21.0
@@ -31,7 +31,7 @@ require (
 	github.com/matryer/is v1.4.1 // indirect
 	github.com/pelletier/go-toml/v2 v2.2.4 // indirect
 	github.com/sagikazarmark/locafero v0.11.0 // indirect
-	github.com/sapcc/go-api-declarations v1.25.1 // indirect
+	github.com/sapcc/go-api-declarations v1.26.0 // indirect
 	github.com/sourcegraph/conc v0.3.1-0.20240121214520-5f936abd7ae8 // indirect
 	github.com/spf13/afero v1.15.0 // indirect
 	github.com/spf13/cast v1.10.0 // indirect
